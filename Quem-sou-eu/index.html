@@ -1,0 +1,168 @@
+<!DOCTYPE html> <!---aqui definimos o tipo de documento -->
+<html lang="pt-BR">
+    <!--a tag head é utilizada para configurar a nossa pagina-->
+    <head>
+     <!--esta tag serve para dizer quais tipos de caracteres vamos utilizar no site-->
+    <meta charset="utf-8"/>
+    <!--aqui configuramos a escala (tipos de tela )em que o site vai ser exibido-->
+<meta name="viewport" content="width=device-width, inicial-scale=1"/>
+<!--titulo da pagina, exibindo na guia do site -->
+<title>Quem sou eu</title>
+    </head>
+    <!--a tag body é usada para trazer as informações que vão aparecer dentro do site-->
+    <body>
+   <!-- (header)cabeçalho-->     
+<header>
+    <!--as tags de (h) são para titulos e elas definem a importancia,
+     o peso, daquele titulo dentro da pagina, eles variam de h1 a h6, onde h1 é o mais importante e h6 menos importante-->
+ <h1>Quem sou eu</h1>
+  <!--tag <p></P> serve para criar um paragrafo dentro da pagina-->
+    <p>uma pagina simples para me apresentar ao mundo</p> 
+</header>
+<!--(main)corpo-->
+<main>
+<section>
+<h2>Sobre mim</h2>
+<!--a tag img serve pra por imagem no site
+ela cem com duas propriedades: a propriedade src serve para mostrar o caminho da imagem 
+alt é a descrição desta imagem
+width ajusta a imagem -->
+<img src="https://tse3.mm.bing.net/th/id/OIP.hLNpNAedebdREnCYC-ifLgHaD5?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3"
+ alt="Mulher sorrindo em ambiente corporativo">
+<p>
+    <!--a tag strong serve para destacar uma palavra-->
+    <!--a tag br serve para quebrar linha-->
+    olá Eu sou <strong> Hallan</strong> e adoro aprender sobre tecnologia.  
+    <br/> acredito que programar é uma forma de contar historias e resolver problemas do mundo.  <br/>
+    nesta pagina, você vai conhecer um pouco mais sobre mim.
+</p>
+</section>
+<section>
+<h2>interesses</h2>
+<p> Algumas coisas que me fazem brilhar os olhos:</p>
+<!--para criar listas podemos usar as seguintes tags:
+(ul) listas sem ordem
+(ol) listas ordenadas
+cada item dentro de uma lista precisa vir dentro de uma tag li-->
+<ul> 
+<li>programação de js</li>
+<li>Arduino</li>
+<li>fluxograma</li>
+<li>projetos reais</li>
+<li>projetos de baixo xusto usando automação</li>
+</ul>
+</section>
+<section>
+  <h2>Objetivos</h2>
+  <p> Metas para os proximos meses:</p>
+  <ol>
+   <li>Aprender a desenvolver  sites usando HTML, CSS e JS</li>
+   <li>Aprender automação usando ESP32</li>
+   <li>Aprender redes com cabeamento estruturado</li> 
+  </ol>  
+</section>
+<section>
+  <h2>Contatos</h2>
+  <p>Preencha o formulário para falar comigo</p>
+  <!-- a tag (form) cria um formulario que pode ser usado para colocar informações do usuário
+   O atributo (action) define para onde os dados serão enviados, como ainda não temos isso definido deixamos como (#)
+   O atributo (method) define como os dados serão enviados, o (post) é o mais comum e significa que esses dados vão ser salvos em algum local-->
+  <form action="#" > 
+    <!-- (label) serve para descrever o campo, ou seja, criar uma legenda
+     O atributo(for) deve sempre ter o mesmo valor que o (id) do campo que ela descreve
+     isso faz com que a acessibilidade fique melhor, porque ao clicar no texto, o campo de digitação é selecionado-->
+<label for="nome"> nome : </label>
+<br>
+<!--A tag (input) cria um campo de entrada, uma caixa para o usuário digitar algo.
+O (type) serve para indicar qual tipo de valor que o campo vai receber.
+O (name) é o nome da informação que vai ser enviada no formulario>
+o (id) é o identificador unico usado para vincular o campo com o (label )
+(required) informação obrigatoria-->
+<input type="text" name="email" id="email">
+<br><br>
+
+<label for="email"> e-mail:</label>
+<br>
+<input type="email" name="email" id="email" required>
+<br><br>
+
+<label for="mensagem"> mensagem:</label>
+<br>
+<input type="text" name="mensagem" id="mensagem">
+<br><br>
+<!-- A tag (button) cria um botão clicavel. O atributo (type) indica o tipo do botão,
+ nesse caso o submit indica que o botão vai enviar o formulario-->
+<button type="submit"> Enviar mensagem</button>
+  </form>  
+</section>
+<section>
+    <!--a tag (table) cria uma tabela para organizar dados em linhas e colunas
+    o atributo border é usado apenas para mostrar as bordas de forma simples-->
+    <table border="1">
+        <!-- a tag (caption) define o título ou legenda da tabela.
+         ela aparece logo acima e serve para descrever o conteudo da tabela-->
+        <caption>Minhas habilidades</caption>
+        <!--a tag (thead) (table head) agrupa as linhas que formam o cabeçalho de tabela.
+        dentro dele, usamos (tr) (table row ) para criar uma linha e (th) (table header)
+        para definir as células do cabeçalho -->
+      <thead>
+        <!-- cada tr cria uma linha na tabela-->
+        <tr>
+            <!--cada th representa o titulo de uma coluna-->
+            <th>Linguagem</th>
+            <th>Principais conteudos</th>
+            <th>Nivel de dificuldades</th>
+        </tr>
+      </thead>
+        
+      <tbody>
+        <tr>
+            <td>HTML</td>
+            <td>
+                Estrutura de paginas, tags, links, listas, formulario e tabelas
+            </td>
+            <td>facil 😁</td>
+        </tr>
+        <tr>
+            <td>CSS</td>
+            <td>
+                cores, fontes, layouts, responsabilidade e animações simples
+            </td>
+            <td>médio 😁❤️</td>
+            <tr>
+            </tr>
+            <td>javascript</td>
+            <td>
+                Variaveis, funções, eventos, condixionais e manipulação do DOM
+            </td>
+            <td>Dificil 👍👍👍</td>
+        </tr>
+        <tr>
+            <td>c++</td>
+            <td>Variaveis, estruturas de controle e funções</td>
+            <td>Dificil👍👍👍</td>
+        </tr>
+      </tbody>
+      </table>
+</section>
+<section>
+    <h2>Redes Sociais </h2>
+    <!--a tag (a) é uma tag de ancora que cria um link para outras paginas
+    o href serve para acrescentar este link ao texto-->
+    <p>
+        Instagram: <a href="https://www.Instagram.com/">@levita_matheus_hallan</a>
+    </p>
+    <p>
+        Linkedin: <a>@Hallan33</a>
+    </p>
+    <p>
+        Github: <a href="https://Github.com">@Hallan12</a>
+    </p>
+</section>
+</main>
+<!--(footer)rodapé-->
+<footer>
+<p>Site desenvolvido pela turma de IOT01</p>
+</footer>
+    </body>
+</html> 
